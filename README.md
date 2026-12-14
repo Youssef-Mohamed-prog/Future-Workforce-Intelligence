@@ -25,3 +25,4 @@ By combining Data Analytics, Machine Learning, and Future Skills Intelligence, t
 ## 3. Power BI Dashboard Walkthrough 📊
 
 Now, let's explore the Power BI dashboard pages and walk through the key insights, visualizations, and findings of the project.
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/05b41168-1833-4d77-a315-bf4cb1d8c168" />
