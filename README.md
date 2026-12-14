@@ -14,6 +14,8 @@ By combining Data Analytics, Machine Learning, and Future Skills Intelligence, t
 
 ## 2. Explore the Project 🚀
 
+- [Future Workforce Intelligence – Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYjk1MTEyM2UtOTNlMi00ZWNkLTljYjktMTBjMmFkOWYzMWIwIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
+
 - [Employee Attrition Risk Prediction](https://youssef-mohamed-prog.github.io/ttrition-project/)
 
 - [Solo Leveling – AI Assistant](https://hr-assistant-vw2d.onrender.com/)
